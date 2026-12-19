@@ -4,7 +4,7 @@
 cd /root
 
 # 1. 下载哪吒探针
-wget https://ghfast.top/https://github.com/railzen/nezha-zero/releases/download/v0.20.27/nezha-agent_linux_arm64.zip
+wget https://ghfast.top/https://github.com/railzen/nezha-zero/releases/download/v0.20.29/nezha-agent_linux_arm64.zip
 
 # 2. 解压、移动并赋予执行权限
 unzip -o nezha-agent_linux_arm64.zip
@@ -16,7 +16,7 @@ cat >/etc/config/nezha-agent <<'EOF'
 config nezha 'main'
     option server 'ip.kongzirong.com'
     option port   '5555'
-    option key    '2Q0LPpxFPORapUFcF0'
+    option key    'zVismyr2QfApLmLvC0'
     # 可选：额外参数（留空即可，或填 '-d' 等）
     option extra  ''
 EOF
